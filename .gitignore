@@ -1,0 +1,15 @@
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+.env
+
+.vscode/
+
+.DS_Store
+
+data/tasks.json.env
+__pycache__/
+.venv/
+venv/
